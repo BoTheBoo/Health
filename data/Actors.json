@@ -1,0 +1,11 @@
+[
+null,
+{"id":1,"battlerName":"Actor1_1","characterIndex":6,"characterName":"SF_People1","classId":1,"equips":[2,0,0,3,0],"faceIndex":0,"faceName":"grandpa","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""},
+{"id":2,"battlerName":"Actor1_2","characterIndex":4,"characterName":"People2","classId":2,"equips":[2,0,0,9,0],"faceIndex":0,"faceName":"laugher","traits":[],"initialLevel":1,"maxLevel":99,"name":"Laughing Man","nickname":"","note":"","profile":""},
+{"id":3,"battlerName":"Actor1_3","characterIndex":4,"characterName":"SF_Actor1","classId":5,"equips":[31,0,65,5,0],"faceIndex":4,"faceName":"SF_Actor1","traits":[],"initialLevel":1,"maxLevel":99,"name":"Victor","nickname":"","note":"","profile":""},
+{"id":4,"battlerName":"Actor1_4","characterIndex":4,"characterName":"People3","classId":3,"equips":[31,0,0,5,0],"faceIndex":0,"faceName":"okinawan","traits":[],"initialLevel":1,"maxLevel":99,"name":"Monk","nickname":"","note":"","profile":""},
+{"id":5,"battlerName":"Actor1_5","characterIndex":4,"characterName":"SF_Actor2","classId":4,"equips":[5,0,0,20,0],"faceIndex":0,"faceName":"Screenshot 2026-12-10 at 10.32.11 AM","traits":[],"initialLevel":1,"maxLevel":99,"name":"Yuji","nickname":"","note":"","profile":""},
+{"id":6,"battlerName":"Actor1_6","characterIndex":5,"characterName":"Actor1","classId":2,"equips":[7,0,65,21,0],"faceIndex":5,"faceName":"Actor1","traits":[],"initialLevel":1,"maxLevel":99,"name":"Kasey","nickname":"","note":"","profile":""},
+{"id":7,"battlerName":"Actor1_7","characterIndex":6,"characterName":"Actor1","classId":3,"equips":[7,0,0,20,0],"faceIndex":6,"faceName":"Actor1","traits":[],"initialLevel":1,"maxLevel":99,"name":"Eliot","nickname":"","note":"","profile":""},
+{"id":8,"battlerName":"Actor1_8","characterIndex":7,"characterName":"Actor1","classId":3,"equips":[7,0,0,20,0],"faceIndex":7,"faceName":"Actor1","traits":[],"initialLevel":1,"maxLevel":99,"name":"Roza","nickname":"","note":"","profile":""}
+]
